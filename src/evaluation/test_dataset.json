@@ -1,0 +1,10 @@
+[
+    {
+        "question": "How many casual leave days are employees eligible for?",
+        "expected_answer": "Employees are eligible for 12 days of casual leave per year.",
+        "relevant_sources": [
+            "company_policy.txt",
+            "employee_handbook.pdf"
+        ]
+    }
+]

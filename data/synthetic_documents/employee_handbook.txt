@@ -1,0 +1,29 @@
+TECHNOVA SOLUTIONS — EMPLOYEE HANDBOOK
+Fictional training document. All policies below are invented for RAG testing.
+
+1. Onboarding
+New employees must complete their joining documentation and identity verification on or before their first working day. The IT team issues a company email account and laptop after the required approvals. New joiners attend an orientation session during their first week.
+
+2. Probation
+New employees normally complete a six-month probation period. Their manager reviews progress during the third month and at the end of the sixth month. Confirmation is communicated in writing by Human Resources.
+
+3. Learning and Development
+Employees may request up to INR 12,000 per financial year for approved job-related courses or certifications. The employee must obtain manager approval before enrolling. Reimbursement requires proof of successful completion and payment.
+
+4. Performance Reviews
+Formal performance reviews take place twice each year, typically in June and December. Reviews consider role objectives, quality of work, collaboration, and professional development. Employees should discuss goals with their manager during each review cycle.
+
+5. Payroll
+Salary is normally credited on the last working day of each month. Employees can download payslips from the employee self-service portal. Payroll questions should be sent to the payroll team with the relevant month and a description of the issue.
+
+6. Grievances
+Employees may raise workplace concerns with their manager or Human Resources. If the concern involves the direct manager, employees may contact Human Resources directly. HR will acknowledge a formal grievance within three working days.
+
+7. Resignation and Notice
+Employees who resign are expected to provide 30 calendar days of written notice unless their employment agreement states otherwise. Resignations must be submitted to the manager with a copy to Human Resources. The employee must return company property before the final working day.
+
+8. Company Equipment
+Company laptops, access cards, and other equipment are provided for business use. Employees must take reasonable care of equipment and report loss or damage to IT as soon as possible. All issued equipment must be returned during offboarding.
+
+9. Communication
+Employees should use their company email for official business communication. Sensitive employee or customer information must not be shared through personal email accounts or unapproved messaging services.

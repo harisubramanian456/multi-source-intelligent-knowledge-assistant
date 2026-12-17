@@ -1,0 +1,1604 @@
+{
+    "total_questions": 25,
+    "average_retrieval_metrics": {
+        "precision_at_4": 0.6,
+        "recall_at_4": 1.0,
+        "mrr": 1.0
+    },
+    "average_answer_metrics": {
+        "answer_token_precision": 0.7801,
+        "answer_token_recall": 0.9307,
+        "answer_token_f1": 0.8398
+    },
+    "average_citation_metrics": {
+        "citation_count": 1.0,
+        "valid_citation_count": 1.0,
+        "invalid_citations": null,
+        "citation_precision": 1.0
+    },
+    "average_judge_metrics": {
+        "faithfulness_score": 5.0,
+        "faithfulness_reason": null,
+        "answer_relevance_score": 5.0,
+        "answer_relevance_reason": null,
+        "correctness_score": 5.0,
+        "correctness_reason": null
+    },
+    "individual_results": [
+        {
+            "question": "What are the standard working hours?",
+            "expected_answer": "The standard working day is 9:30 AM to 6:30 PM, Monday through Friday, with a one-hour lunch break.",
+            "generated_answer": "The standard working hours are from 9:30 AM to 6:30 PM, Monday through Friday [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.75,
+                "answer_token_recall": 0.6,
+                "answer_token_f1": 0.6667
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the retrieved document context, which states that the standard working day is 9:30 AM to 6:30 PM, Monday through Friday.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely responds to the question about standard working hours.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context regarding the working days and hours."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 5.935095310211182
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 0.38897302746772766
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -10.092844009399414
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -10.414270401000977
+                }
+            ]
+        },
+        {
+            "question": "Which days are considered the normal working days?",
+            "expected_answer": "Monday through Friday.",
+            "generated_answer": "The standard working days are Monday through Friday [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.3333,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.5
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is fully supported by the retrieved context, which states that the standard working day is Monday through Friday.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately answers the question regarding which days are considered normal working days.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 2.136575937271118
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -5.143895626068115
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.315671920776367
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.072160720825195
+                }
+            ]
+        },
+        {
+            "question": "When should an employee tell their manager about being late?",
+            "expected_answer": "They should inform their manager if they expect to arrive more than 15 minutes late.",
+            "generated_answer": "An employee should inform their manager if they expect to arrive more than 15 minutes late [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.8235,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.9032
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is completely supported by the retrieved document context, which states that employees should inform their manager if they expect to arrive more than 15 minutes late.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately addresses the question regarding when an employee should tell their manager about being late.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 6.596817970275879
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -0.01655348390340805
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -3.022177219390869
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.671319961547852
+                }
+            ]
+        },
+        {
+            "question": "How do employees correct a missed attendance check-in?",
+            "expected_answer": "They must submit an attendance correction request to their manager within two working days.",
+            "generated_answer": "If an employee forgets to check in or check out, they must submit a correction request to their manager within two working days [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.5909,
+                "answer_token_recall": 0.9286,
+                "answer_token_f1": 0.7222
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is directly supported by the retrieved context, which states that employees must submit a correction request to their manager within two working days.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately addresses how employees correct a missed attendance check-in.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -0.3979645371437073
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.497393608093262
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -9.678375244140625
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -10.11042594909668
+                }
+            ]
+        },
+        {
+            "question": "How many casual leave days are provided each year?",
+            "expected_answer": "Employees receive 12 days of casual leave per calendar year.",
+            "generated_answer": "Employees are eligible for 12 days of casual leave per calendar year [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.6923,
+                "answer_token_recall": 0.9,
+                "answer_token_f1": 0.7826
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the information found in the retrieved document context regarding casual leave days without introducing any unsupported claims.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question about the number of casual leave days provided each year.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context, correctly stating that employees receive 12 days of casual leave per calendar year."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 7.554284572601318
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 1.353082537651062
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -0.4954254925251007
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.692626953125
+                }
+            ]
+        },
+        {
+            "question": "How early should casual leave normally be requested?",
+            "expected_answer": "Casual leave requests should be submitted to the manager at least two days in advance.",
+            "generated_answer": "Casual leave requests should be submitted to the employee's manager at least two days in advance [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.8333,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.9091
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is directly supported by the retrieved context, which states that casual leave requests should be submitted at least two days in advance.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately addresses how early casual leave should be requested.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 6.932835578918457
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 3.599273204803467
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -6.8365068435668945
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.36473274230957
+                }
+            ]
+        },
+        {
+            "question": "What should an employee do when emergency leave is needed?",
+            "expected_answer": "The employee should report emergency leave to the manager as soon as reasonably possible.",
+            "generated_answer": "When emergency leave is needed, the employee should report it to their manager as soon as reasonably possible [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.6667,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.8
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the retrieved context, stating that emergency leave should be reported to the manager as soon as reasonably possible.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely addresses the user's question regarding what an employee should do when emergency leave is needed.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved context without any errors or unsupported claims."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 1.201074242591858
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -6.31654167175293
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -6.689765930175781
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.675756454467773
+                }
+            ]
+        },
+        {
+            "question": "How many sick leave days are available per calendar year?",
+            "expected_answer": "Employees receive 8 days of sick leave per calendar year.",
+            "generated_answer": "Employees receive 8 days of sick leave per calendar year [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 1.0,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9091,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.9524
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is fully supported by the retrieved context, which states that employees receive 8 days of sick leave per calendar year.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely responds to the question about the number of sick leave days available per calendar year.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 7.850227355957031
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 2.322556257247925
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 1.6008210182189941
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.223614692687988
+                }
+            ]
+        },
+        {
+            "question": "When is a medical certificate required for sick leave?",
+            "expected_answer": "A medical certificate is required for an absence of more than two consecutive working days.",
+            "generated_answer": "A medical certificate is required for absences of more than two consecutive working days [S2].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.8667,
+                "answer_token_recall": 0.8667,
+                "answer_token_f1": 0.8667
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is fully supported by the retrieved context, which states that employees must submit a medical certificate for an absence of more than two consecutive working days.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely addresses the question regarding when a medical certificate is required.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -3.011070728302002
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.715179443359375
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -6.262213706970215
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -10.065584182739258
+                }
+            ]
+        },
+        {
+            "question": "How many earned leave days do employees receive?",
+            "expected_answer": "Employees receive 15 days of earned leave per calendar year.",
+            "generated_answer": "Employees receive 15 days of earned leave per calendar year [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9091,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.9524
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the information found in the retrieved context that employees receive 15 days of earned leave per calendar year.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question about how many earned leave days employees receive.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 8.847641944885254
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 2.486149311065674
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 1.8417749404907227
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -1.9927949905395508
+                }
+            ]
+        },
+        {
+            "question": "How far in advance should earned leave be requested?",
+            "expected_answer": "Earned leave should normally be requested at least seven calendar days before the first day of leave.",
+            "generated_answer": "Earned leave should normally be requested at least seven calendar days before the first day of leave [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9412,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.9697
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is fully supported by the retrieved context, which states that earned leave should normally be requested at least seven calendar days before the first day of leave.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question about how far in advance earned leave should be requested.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 6.93494987487793
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 4.603398323059082
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.395253658294678
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -9.538972854614258
+                }
+            ]
+        },
+        {
+            "question": "How many work-from-home days can an employee request each week?",
+            "expected_answer": "Employees may request up to two work-from-home days per week, subject to manager approval and role suitability.",
+            "generated_answer": "Employees may request up to two work-from-home days per week, subject to manager approval and role suitability [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9474,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.973
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is entirely supported by the retrieved context, which states that employees may request up to two work-from-home days per week.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately answers the question regarding the number of work-from-home days an employee can request.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context without adding any unsupported claims."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 8.334537506103516
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -1.2301781177520752
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -2.9514522552490234
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -3.3262407779693604
+                }
+            ]
+        },
+        {
+            "question": "Where must confidential company files be stored?",
+            "expected_answer": "Confidential company files must be stored only in approved company systems.",
+            "generated_answer": "Company files containing confidential information must be stored only in approved company systems [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.7692,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.8696
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is directly derived from and fully supported by the retrieved document context.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately addresses the question of where confidential company files must be stored.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 8.203380584716797
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.291542053222656
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.540390968322754
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.91862678527832
+                }
+            ]
+        },
+        {
+            "question": "How soon should a suspected phishing message be reported?",
+            "expected_answer": "It must be reported to the IT security team immediately.",
+            "generated_answer": "Suspected phishing messages must be reported to the IT security team immediately [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.6923,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.8182
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer directly uses the information from the company policy document stating that suspected phishing messages must be reported to the IT security team immediately.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question of how soon a suspected phishing message should be reported.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context, stating it must be reported immediately."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 6.041640758514404
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -5.696633815765381
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.062889099121094
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.209192276000977
+                }
+            ]
+        },
+        {
+            "question": "Within how many days must business expenses be submitted?",
+            "expected_answer": "Business expenses must be submitted within 30 calendar days of the transaction.",
+            "generated_answer": "Business expenses must be submitted within 30 calendar days of the transaction [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 1.0,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9231,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.96
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the retrieved context, stating that business expenses must be submitted within 30 calendar days of the transaction.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question about the submission timeframe for business expenses.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 8.9913330078125
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -1.6300935745239258
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -3.4801459312438965
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.449657917022705
+                }
+            ]
+        },
+        {
+            "question": "How long is the normal probation period?",
+            "expected_answer": "New employees normally complete a six-month probation period.",
+            "generated_answer": "The normal probation period for new employees is six months [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.4545,
+                "answer_token_recall": 0.5556,
+                "answer_token_f1": 0.5
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the retrieved document context, which states that new employees normally complete a six-month probation period.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question regarding the length of the normal probation period.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 4.080552101135254
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.125262260437012
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -9.032938003540039
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -9.049413681030273
+                }
+            ]
+        },
+        {
+            "question": "When are probation progress reviews conducted?",
+            "expected_answer": "The manager reviews progress during the third month and at the end of the sixth month.",
+            "generated_answer": "Probation progress reviews are conducted by the manager during the third month and at the end of the sixth month [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.7059,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.8276
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is fully supported by the retrieved context, which states that the manager reviews progress during the third month and at the end of the sixth month.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately addresses the question of when probation progress reviews are conducted.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context, accurately noting the timing of the probation progress reviews."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.692002296447754
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -5.538455963134766
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -6.657083034515381
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -11.203462600708008
+                }
+            ]
+        },
+        {
+            "question": "What is the annual learning and development allowance?",
+            "expected_answer": "Employees may request up to INR 12,000 per financial year for approved job-related courses or certifications.",
+            "generated_answer": "Employees may request up to INR 12,000 per financial year for approved job-related courses or certifications [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9474,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.973
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is fully supported by the retrieved context, which states that employees may request up to INR 12,000 per financial year for approved job-related courses or certifications.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately answers the question regarding the annual learning and development allowance.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -2.0948572158813477
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -11.328614234924316
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -11.329150199890137
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -11.393959045410156
+                }
+            ]
+        },
+        {
+            "question": "How often are formal performance reviews held?",
+            "expected_answer": "Formal performance reviews take place twice each year, typically in June and December.",
+            "generated_answer": "Formal performance reviews take place twice each year, typically in June and December [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 1.0,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9286,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.963
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer directly quotes and relies entirely on information explicitly stated in the retrieved context regarding formal performance reviews.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question about how often formal performance reviews are held.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 7.241806983947754
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.723456382751465
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.845198631286621
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -10.036279678344727
+                }
+            ]
+        },
+        {
+            "question": "When is salary normally credited?",
+            "expected_answer": "Salary is normally credited on the last working day of each month.",
+            "generated_answer": "Salary is normally credited on the last working day of each month [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9231,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.96
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the retrieved document context, which states that salary is normally credited on the last working day of each month.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the user's question regarding when the salary is normally credited.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 5.253997802734375
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.667234420776367
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -10.629945755004883
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -11.18235969543457
+                }
+            ]
+        },
+        {
+            "question": "How quickly will HR acknowledge a formal grievance?",
+            "expected_answer": "HR will acknowledge a formal grievance within three working days.",
+            "generated_answer": "HR will acknowledge a formal grievance within three working days [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9091,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.9524
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is fully supported by the retrieved context, which states that HR will acknowledge a formal grievance within three working days.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely addresses the question about how quickly HR will acknowledge a formal grievance.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 8.746150970458984
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.931726455688477
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.618858337402344
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.661545753479004
+                }
+            ]
+        },
+        {
+            "question": "What notice period is normally expected when resigning?",
+            "expected_answer": "Employees are expected to provide 30 calendar days of written notice unless their employment agreement states otherwise.",
+            "generated_answer": "Employees who resign are normally expected to provide 30 calendar days of written notice, unless their employment agreement states otherwise [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.8095,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.8947
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is entirely supported by the retrieved document context, which states that employees resigning are expected to provide 30 calendar days of written notice unless stated otherwise.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and accurately addresses the question regarding the normally expected notice period when resigning.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 6.106728553771973
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -6.125984191894531
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.1470537185668945
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.438215255737305
+                }
+            ]
+        },
+        {
+            "question": "Who should receive a resignation letter?",
+            "expected_answer": "The resignation must be submitted to the manager with a copy to Human Resources.",
+            "generated_answer": "Resignations must be submitted to the employee's manager with a copy sent to Human Resources [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 1.0,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.6875,
+                "answer_token_recall": 0.9167,
+                "answer_token_f1": 0.7857
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the retrieved context, which states that resignations must be submitted to the manager with a copy to Human Resources.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question of who should receive a resignation letter.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -1.66069757938385
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -10.460630416870117
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -10.854625701904297
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -11.024285316467285
+                }
+            ]
+        },
+        {
+            "question": "What should employees do with company equipment when leaving?",
+            "expected_answer": "Employees must return all issued company equipment before the final working day.",
+            "generated_answer": "When leaving (during offboarding), employees must return all issued equipment [S3].",
+            "retrieval_metrics": {
+                "precision_at_4": 1.0,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.5455,
+                "answer_token_recall": 0.5,
+                "answer_token_f1": 0.5217
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is fully supported by the retrieved context, which states that all issued equipment must be returned during offboarding.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely addresses what employees should do with company equipment when leaving.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved context regarding returning company equipment during offboarding/leaving."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -1.3200688362121582
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -1.888270616531372
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.73677921295166
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -4.88555383682251
+                }
+            ]
+        },
+        {
+            "question": "Can sensitive employee information be sent through a personal email account?",
+            "expected_answer": "No. Sensitive employee or customer information must not be shared through personal email accounts or unapproved messaging services.",
+            "generated_answer": "No, sensitive employee or customer information must not be shared through personal email accounts or unapproved messaging services [S1].",
+            "retrieval_metrics": {
+                "precision_at_4": 0.5,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.9444,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.9714
+            },
+            "citation_metrics": {
+                "citation_count": 1,
+                "valid_citation_count": 1,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer is directly supported by the retrieved context, which explicitly states that sensitive employee or customer information must not be shared through personal email accounts.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the question of whether sensitive employee information can be sent through a personal email account.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is fully consistent with both the reference answer and the retrieved document context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": 8.08393669128418
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -5.694333553314209
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\employee_handbook.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -7.725197792053223
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\synthetic_documents\\company_policy.txt",
+                    "section": "",
+                    "page": null,
+                    "rerank_score": -8.295171737670898
+                }
+            ]
+        }
+    ]
+}

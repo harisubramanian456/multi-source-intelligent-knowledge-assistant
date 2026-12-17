@@ -1,0 +1,155 @@
+{
+    "total_questions": 2,
+    "average_retrieval_metrics": {
+        "precision_at_4": 1.0,
+        "recall_at_4": 1.0,
+        "mrr": 1.0
+    },
+    "average_answer_metrics": {
+        "answer_token_precision": 0.5759,
+        "answer_token_recall": 1.0,
+        "answer_token_f1": 0.6924
+    },
+    "average_citation_metrics": {
+        "citation_count": 2.5,
+        "valid_citation_count": 2.5,
+        "invalid_citations": null,
+        "citation_precision": 1.0
+    },
+    "average_judge_metrics": {
+        "faithfulness_score": 5.0,
+        "faithfulness_reason": null,
+        "answer_relevance_score": 5.0,
+        "answer_relevance_reason": null,
+        "correctness_score": 5.0,
+        "correctness_reason": null
+    },
+    "individual_results": [
+        {
+            "question": "How many casual leave days are employees eligible for?",
+            "expected_answer": "Employees are eligible for 12 days of casual leave per year.",
+            "generated_answer": "Employees are eligible for 12 days of casual leave per year [S1, S2].",
+            "retrieval_metrics": {
+                "precision_at_4": 1.0,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.8462,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.9167
+            },
+            "citation_metrics": {
+                "citation_count": 2,
+                "valid_citation_count": 2,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "The generated answer accurately reflects the retrieved documents, which state that employees are eligible for 12 days of casual leave per year.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and concisely answers the user's question regarding the number of casual leave days.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The generated answer is factually consistent with both the reference answer and the retrieved context."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\documents\\company_policy.txt",
+                    "section": "Company Policy > Leave Policy > Casual Leave",
+                    "page": null,
+                    "rerank_score": 8.827606201171875
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "employee_handbook.pdf",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\documents\\employee_handbook.pdf",
+                    "section": "Leave Policy > Casual Leave",
+                    "page": 1,
+                    "rerank_score": 8.622435569763184
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.pdf",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\documents\\employee_handbook.pdf",
+                    "section": "Leave Policy > Casual Leave",
+                    "page": 1,
+                    "rerank_score": 1.6279714107513428
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "employee_handbook.pdf",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\documents\\employee_handbook.pdf",
+                    "section": "Leave Policy > Sick Leave",
+                    "page": 1,
+                    "rerank_score": -0.41315168142318726
+                }
+            ]
+        },
+        {
+            "question": "What is the casual leave policy?",
+            "expected_answer": "Employees are eligible for 12 days of casual leave per year.",
+            "generated_answer": "Based on the provided documents, the casual leave policy is as follows:\n\n* Employees are eligible for 12 days of casual leave per year [S1, S2].\n* Leave requests must be submitted to the manager at least 2 days (or two days) in advance [S1, S3].",
+            "retrieval_metrics": {
+                "precision_at_4": 1.0,
+                "recall_at_4": 1.0,
+                "mrr": 1.0
+            },
+            "answer_metrics": {
+                "answer_token_precision": 0.3056,
+                "answer_token_recall": 1.0,
+                "answer_token_f1": 0.4681
+            },
+            "citation_metrics": {
+                "citation_count": 3,
+                "valid_citation_count": 3,
+                "invalid_citations": [],
+                "citation_precision": 1.0
+            },
+            "judge_metrics": {
+                "faithfulness_score": 5.0,
+                "faithfulness_reason": "All claims in the generated answer (12 days of casual leave per year and submitting requests 2 days in advance) are directly supported by the retrieved context.",
+                "answer_relevance_score": 5.0,
+                "answer_relevance_reason": "The generated answer directly and comprehensively addresses the question regarding the casual leave policy.",
+                "correctness_score": 5.0,
+                "correctness_reason": "The answer is fully consistent with both the reference answer and the retrieved context, providing the correct number of casual leave days and including additional correct details from the context without any factual contradictions."
+            },
+            "sources": [
+                {
+                    "source_id": "S1",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\documents\\company_policy.txt",
+                    "section": "Company Policy > Leave Policy > Casual Leave",
+                    "page": null,
+                    "rerank_score": 4.163161277770996
+                },
+                {
+                    "source_id": "S2",
+                    "file_name": "employee_handbook.pdf",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\documents\\employee_handbook.pdf",
+                    "section": "Leave Policy > Casual Leave",
+                    "page": 1,
+                    "rerank_score": 3.980534315109253
+                },
+                {
+                    "source_id": "S3",
+                    "file_name": "employee_handbook.pdf",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\documents\\employee_handbook.pdf",
+                    "section": "Leave Policy > Casual Leave",
+                    "page": 1,
+                    "rerank_score": 3.052760124206543
+                },
+                {
+                    "source_id": "S4",
+                    "file_name": "company_policy.txt",
+                    "source": "D:\\RAG projects\\multi_source_knowledge_assistant\\data\\documents\\company_policy.txt",
+                    "section": "Company Policy > Leave Policy > Leave Records",
+                    "page": null,
+                    "rerank_score": -4.368757724761963
+                }
+            ]
+        }
+    ]
+}
