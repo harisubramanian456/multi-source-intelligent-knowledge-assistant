@@ -315,5 +315,19 @@ GitHub: [harisubramanian456](https://github.com/harisubramanian456)
 Project Repository: [Multi-Source Intelligent Knowledge Assistant](https://github.com/harisubramanian456/multi-source-intelligent-knowledge-assistant)
 
 ---
+## Application Screenshots
+
+### NEXUS AI Dashboard
+
+The main dashboard displays the system status, indexed documents, total chunks, and AI engine.
+
+![NEXUS AI Dashboard](screenshots/nexus-dashboard.png)
+
+### AI Assistant and Document Management
+
+Upload PDF, DOCX, and TXT documents, explore the knowledge base, and ask questions to receive context-aware answers.
+
+![NEXUS AI Assistant](screenshots/nexus-assistant.png)
 
 If you find this project interesting, consider giving the repository a star!
+
