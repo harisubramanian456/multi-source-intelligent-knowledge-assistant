@@ -321,14 +321,15 @@ Project Repository: [Multi-Source Intelligent Knowledge Assistant](https://githu
 
 The main dashboard displays the system status, indexed documents, total chunks, and AI engine.
 
-![Nexs AI Dashboard](screenshots/nexus-dashboard.png)
+![Nexs AI Dashboard](screenshots/nexs-dashboard.png)
 
 ### AI Assistant and Document Management
 
 Upload PDF, DOCX, and TXT documents, explore the knowledge base, and ask questions to receive context-aware answers.
 
-![Nexs AI Assistant](screenshots/nexus-assistant.png)
+![Nexs AI Assistant](screenshots/nexs-assistant.png)
 
 If you find this project interesting, consider giving the repository a star!
+
 
 
