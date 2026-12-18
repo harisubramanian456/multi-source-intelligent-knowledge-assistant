@@ -1,4 +1,4 @@
-# Multi-Source Intelligent Knowledge Assistant
+﻿# Multi-Source Intelligent Knowledge Assistant
 
 An advanced Retrieval-Augmented Generation (RAG) application that transforms information from multiple document formats into an intelligent, searchable knowledge assistant.
 
@@ -138,39 +138,39 @@ Evaluation covers retrieval quality, answer quality, citation validity, and LLM-
 
 ```text
 multi-source-intelligent-knowledge-assistant/
-│
-├── app/
-│   ├── routes/
-│   ├── schemas/
-│   └── services/
-│
-├── src/
-│   ├── ingestion/
-│   ├── chunking/
-│   ├── embeddings/
-│   ├── vectorstore/
-│   ├── retrieval/
-│   ├── generation/
-│   ├── evaluation/
-│   └── utils/
-│
-├── data/
-│   ├── documents/
-│   ├── synthetic_documents/
-│   └── evaluation/
-│
-├── reports/
-│
-├── streamlit_app.py
-├── main.py
-├── run_evaluation.py
-├── run_synthetic_evaluation.py
-│
-├── .env.example
-├── .gitignore
-├── pyproject.toml
-├── requirements.txt
-└── uv.lock
+â”‚
+â”œâ”€â”€ app/
+â”‚   â”œâ”€â”€ routes/
+â”‚   â”œâ”€â”€ schemas/
+â”‚   â””â”€â”€ services/
+â”‚
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ ingestion/
+â”‚   â”œâ”€â”€ chunking/
+â”‚   â”œâ”€â”€ embeddings/
+â”‚   â”œâ”€â”€ vectorstore/
+â”‚   â”œâ”€â”€ retrieval/
+â”‚   â”œâ”€â”€ generation/
+â”‚   â”œâ”€â”€ evaluation/
+â”‚   â””â”€â”€ utils/
+â”‚
+â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ documents/
+â”‚   â”œâ”€â”€ synthetic_documents/
+â”‚   â””â”€â”€ evaluation/
+â”‚
+â”œâ”€â”€ reports/
+â”‚
+â”œâ”€â”€ streamlit_app.py
+â”œâ”€â”€ main.py
+â”œâ”€â”€ run_evaluation.py
+â”œâ”€â”€ run_synthetic_evaluation.py
+â”‚
+â”œâ”€â”€ .env.example
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ pyproject.toml
+â”œâ”€â”€ requirements.txt
+â””â”€â”€ uv.lock
 ```
 
 ## Getting Started
@@ -317,17 +317,18 @@ Project Repository: [Multi-Source Intelligent Knowledge Assistant](https://githu
 ---
 ## Application Screenshots
 
-### NEXUS AI Dashboard
+### Nexs AI Dashboard
 
 The main dashboard displays the system status, indexed documents, total chunks, and AI engine.
 
-![NEXUS AI Dashboard](screenshots/nexus-dashboard.png)
+![Nexs AI Dashboard](screenshots/nexus-dashboard.png)
 
 ### AI Assistant and Document Management
 
 Upload PDF, DOCX, and TXT documents, explore the knowledge base, and ask questions to receive context-aware answers.
 
-![NEXUS AI Assistant](screenshots/nexus-assistant.png)
+![Nexs AI Assistant](screenshots/nexus-assistant.png)
 
 If you find this project interesting, consider giving the repository a star!
+
 

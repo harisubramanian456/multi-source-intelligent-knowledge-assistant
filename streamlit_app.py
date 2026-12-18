@@ -9,7 +9,7 @@ import streamlit as st
 # ============================================================
 
 st.set_page_config(
-    page_title="NEXUS AI | Knowledge Assistant",
+    page_title="Nexs AI | Knowledge Assistant",
     page_icon="✦",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -494,7 +494,7 @@ def display_document_card(document):
 with st.sidebar:
 
     st.markdown("""
-    <div class="brand">NEXUS <span>AI</span></div>
+    <div class="brand">Nexs <span>AI</span></div>
     <div class="brand-caption">
         INTELLIGENT KNOWLEDGE PLATFORM
     </div>
@@ -848,7 +848,7 @@ with tab_knowledge:
 with tab_about:
 
     st.markdown(
-        '<div class="section-heading">About NEXUS AI</div>',
+        '<div class="section-heading">About Nexs AI</div>',
         unsafe_allow_html=True
     )
 
@@ -860,9 +860,9 @@ with tab_about:
     )
 
     st.markdown("""
-    ### What is NEXUS AI?
+    ### What is Nexs AI?
 
-    NEXUS AI is a Multi-Source Intelligent Knowledge Assistant.
+    Nexs AI is a Multi-Source Intelligent Knowledge Assistant.
     It allows users to upload multiple documents and ask natural-language
     questions. The system retrieves relevant information from the documents
     and generates contextual answers using a Large Language Model.
@@ -933,7 +933,7 @@ with tab_about:
 
 st.markdown("""
 <div class="footer">
-    NEXUS AI · Multi-Source Intelligent Knowledge Assistant
+    Nexs AI · Multi-Source Intelligent Knowledge Assistant
     <br>
     Built with Python, Streamlit, FastAPI and Google Gemini
 </div>

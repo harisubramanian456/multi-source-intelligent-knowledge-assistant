@@ -20,8 +20,8 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="Multi-Source Intelligent Knowledge Assistant",
-    description="RAG-powered document question answering API",
+    title="Nexs AI - Multi-Source Intelligent Knowledge Assistant",
+    description="Nexs AI - RAG-powered document question answering API",
     version="1.0.0",
     lifespan=lifespan
 )
